@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "COBOL: Compilar FOPAG",
+      "type": "shell",
+      "command": "cobc",
+      "args": [
+        "-x",
+        "-free",
+        "-Wall",
+        "FOPAG.cbl",
+        "-o",
+        "FOPAG.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/01-FOLHA-PAGAMENTO"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "COBOL: Executar FOPAG",
+      "type": "shell",
+      "command": ".\\FOPAG.exe",
+      "dependsOn": "COBOL: Compilar FOPAG",
+      "options": {
+        "cwd": "${workspaceFolder}/01-FOLHA-PAGAMENTO"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

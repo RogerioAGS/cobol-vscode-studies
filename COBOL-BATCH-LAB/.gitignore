@@ -1,0 +1,16 @@
+# Executaveis e objetos COBOL
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.int
+*.gnt
+
+# Arquivos gerados
+folha_pagamento.csv
+*.log
+
+# VS Code / sistema
+.DS_Store
+Thumbs.db
