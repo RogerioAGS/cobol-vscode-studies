@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "COBOL: Compilar RELATORIO",
+      "type": "shell",
+      "command": "cobc",
+      "args": ["-x", "-free", "-Wall", "RELATORIO.cbl", "-o", "RELATORIO.exe"],
+      "options": {"cwd": "${workspaceFolder}/03-CONTROL-BREAK"},
+      "problemMatcher": []
+    },
+    {
+      "label": "COBOL: Executar RELATORIO",
+      "type": "shell",
+      "command": ".\\RELATORIO.exe",
+      "dependsOn": "COBOL: Compilar RELATORIO",
+      "options": {"cwd": "${workspaceFolder}/03-CONTROL-BREAK"},
+      "problemMatcher": []
+    }
+  ]
+}

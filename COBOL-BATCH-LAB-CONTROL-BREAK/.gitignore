@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+*.int
+*.gnt
+relatorio_filiais.txt
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "COBOL: Compilar ESTOQUE",
+      "type": "shell",
+      "command": "cobc",
+      "args": [
+        "-x", "-free", "-Wall",
+        "ESTOQUE.cbl", "VALIDAR-CODIGO.cbl",
+        "-o", "ESTOQUE.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/04-CONTROLE-ESTOQUE"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "COBOL: Executar ESTOQUE",
+      "type": "shell",
+      "command": ".\\ESTOQUE.exe",
+      "dependsOn": "COBOL: Compilar ESTOQUE",
+      "options": {
+        "cwd": "${workspaceFolder}/04-CONTROLE-ESTOQUE"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
