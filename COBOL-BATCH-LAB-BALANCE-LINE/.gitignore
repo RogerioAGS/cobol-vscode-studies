@@ -1,0 +1,10 @@
+*.exe
+*.o
+*.obj
+*.int
+*.gnt
+mestre_atualizado.dat
+movimentos_rejeitados.dat
+*.log
+.DS_Store
+Thumbs.db

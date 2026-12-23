@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "COBOL: Compilar BALANCE",
+      "type": "shell",
+      "command": "cobc",
+      "args": ["-x", "-free", "-Wall", "BALANCE.cbl", "-o", "BALANCE.exe"],
+      "options": {"cwd": "${workspaceFolder}/02-BALANCE-LINE"},
+      "problemMatcher": []
+    },
+    {
+      "label": "COBOL: Executar BALANCE",
+      "type": "shell",
+      "command": ".\\BALANCE.exe",
+      "dependsOn": "COBOL: Compilar BALANCE",
+      "options": {"cwd": "${workspaceFolder}/02-BALANCE-LINE"},
+      "problemMatcher": []
+    }
+  ]
+}
